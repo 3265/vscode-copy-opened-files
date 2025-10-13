@@ -4,14 +4,13 @@
     {
       "label": "compile",
       "type": "shell",
-      "command": "source ~/.nvm/nvm.sh && npm run compile",
+      "command": "nvm use latest; npm run compile",
       "options": {
         "shell": {
-          "executable": "/bin/bash",
+          "executable": "/usr/bin/fish",
           "args": ["-c"]
         }
       },
-
       "problemMatcher": [
         "$tsc"
       ],
